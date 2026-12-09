@@ -1,6 +1,6 @@
 # Hola! Soy Juan Manuel 👋
 
-Vivo cerca de Verín, en Ourense, y estudio segundo de **Ingeniería Informática** en la ESEI (Universidade de Vigo, campus de Ourense).
+Vivo en Ourense, y estudio segundo de **Ingeniería Informática** en la ESEI (Universidade de Vigo, campus de Ourense).
 
 Me gusta construir cosas que se usen de verdad: la web del restaurante donde echo una mano, la de un concesionario del pueblo o un escáner para leer lo que le pasa a un coche.
 
